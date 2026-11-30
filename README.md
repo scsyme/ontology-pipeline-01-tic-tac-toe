@@ -36,7 +36,7 @@ Review the source methodology before each modelling increment. Record source evi
 
 ## Status
 
-Stage 1 is in progress. Seven terms are preferred. Cell, empty, occupied, symbol, X and O have approved definitions. [Grid](01-controlled-vocabulary/terms/T016.md) awaits definition approval.
+Stage 1 is in progress. Seven preferred terms have approved definitions. These are cell, empty, occupied, symbol, X, O and [grid](01-controlled-vocabulary/terms/T016.md).
 
 Start with the [term register](01-controlled-vocabulary/terms.md), [source register](01-controlled-vocabulary/sources.md) and [methodology](01-controlled-vocabulary/methodology.md). The concept reviews record evidence, interpretations, selected wording and open decisions.
 
