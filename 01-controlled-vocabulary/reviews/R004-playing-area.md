@@ -8,7 +8,7 @@ source_ids: [S001, S002, S003, S004, S005, S006, S007]
 
 # The whole playing area
 
-Scott selected [grid](../terms/T016.md) after considering [board](../terms/T017.md), the assistant’s recommendation. The grid definition awaits approval. Board remains a candidate for the alternative-term review later in Stage 1.
+Scott selected [grid](../terms/T016.md) after considering [board](../terms/T017.md), the assistant’s recommendation. Scott approved its definition on 2026-11-30. Board remains a candidate for the alternative-term review later in Stage 1.
 
 ## Corpus comparison
 
@@ -25,3 +25,9 @@ Scott selected [grid](../terms/T016.md) after considering [board](../terms/T017.
 ## Interpretation
 
 In MIT’s placement instruction, substituting grid for playing board preserves which nine locations a player can choose from. A move changes the contents of one cell while the arrangement of cells persists. This supports considering the two labels together in this context. Formal assignment of an alternative term is a later Stage 1 decision.
+
+## Definition approval
+
+On 2026-11-30, Scott was asked to approve the proposed grid definition and the replacement of board with grid in the cell definition. He replied “Merged PR” followed by “Yes, I both changes”. This records approval of both proposals in that context.
+
+The canonical wording and approval history are in [grid](../terms/T016.md#agreed-definition) and [cell](../terms/T003.md#agreed-definition).
