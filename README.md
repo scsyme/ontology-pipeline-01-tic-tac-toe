@@ -36,8 +36,8 @@ Review the source methodology before each modelling increment. Record source evi
 
 ## Status
 
-Stage 1 is in progress. Seven preferred terms have approved definitions. These are cell, empty, occupied, symbol, X, O and [grid](01-controlled-vocabulary/terms/T016.md).
+Stage 1 is in progress. Eight preferred terms have approved definitions. These are cell, empty, occupied, symbol, X, O, [grid](01-controlled-vocabulary/terms/T016.md) and [player](01-controlled-vocabulary/terms/T018.md).
 
 Start with the [term register](01-controlled-vocabulary/terms.md), [source register](01-controlled-vocabulary/sources.md) and [methodology](01-controlled-vocabulary/methodology.md). The concept reviews record evidence, interpretations, selected wording and open decisions.
 
-Remaining vocabulary for the competency question includes player, move, turn and terminal outcomes. The game checks above remain proposed experiments.
+Remaining vocabulary for the competency question includes move, turn and terminal outcomes. The game checks above remain proposed experiments.

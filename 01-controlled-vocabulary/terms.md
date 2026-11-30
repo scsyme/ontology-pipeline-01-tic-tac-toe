@@ -43,5 +43,11 @@ Regenerate with `python tools/scripts/generate_terms.py`. Edit the individual re
 | [T016](terms/T016.md) | grid | preferred | [S006](sources/S006.md) | grid | p. 1, opening sentence | square grid of cells |
 | [T017](terms/T017.md) | board | candidate | [S002](sources/S002.md) | board | Opening paragraph, first sentence describing conventional play | board |
 | [T017](terms/T017.md) | board | candidate | [S005](sources/S005.md) | playing board | p. 1, second paragraph, instruction for choosing a square | the nine squares of the playing board |
+| [T018](terms/T018.md) | player | preferred | [S001](sources/S001.md) | players | Opening game description before How to play | a game for two players |
+| [T018](terms/T018.md) | player | preferred | [S002](sources/S002.md) | players | Opening paragraph, first sentence, conventional game | players alternate placing pieces |
+| [T018](terms/T018.md) | player | preferred | [S004](sources/S004.md) | players | Main English definition, retrieved through search on 2026-11-30 | two players write either O or X |
+| [T018](terms/T018.md) | player | preferred | [S005](sources/S005.md) | Players | p. 1, opening paragraph | Players alternate turns |
+| [T018](terms/T018.md) | player | preferred | [S005](sources/S005.md) | player | p. 1, Computer constructor comment | Initializes a new computer player. |
+| [T018](terms/T018.md) | player | preferred | [S006](sources/S006.md) | players | p. 1, opening paragraph | There are two players |
 
 <!-- END GENERATED TERMS -->
